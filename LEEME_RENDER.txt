@@ -1,0 +1,27 @@
+SOIRÉE — PUBLICACIÓN EN GITHUB Y RENDER
+
+1. Cancela la carga anterior en GitHub.
+2. Extrae este ZIP. Sube los archivos extraídos a la raíz de tu repositorio.
+   No subas el propio ZIP, las carpetas de imágenes ni SOIREE.env.txt.
+   Las seis fotos de producto ya están integradas dentro de SOIREE.html.
+3. En Render elige New > Web Service y conecta el repositorio.
+4. Configura:
+   Language / Runtime: Node
+   Build Command: npm install --ignore-scripts --no-audit --no-fund
+   Start Command: npm start
+   Instance Type: Free
+5. En Environment agrega:
+   HOST = 0.0.0.0
+   NODE_ENV = production
+   GEMINI_MODEL = gemini-3.5-flash-lite
+   GEMINI_API_KEY = tu clave, copiada desde tu archivo privado local.
+6. Publica el servicio y abre la dirección que te dé Render.
+
+render.yaml también permite crear el servicio como Blueprint. Pedirá la clave
+privada durante la configuración; no está escrita en los archivos del repositorio.
+
+El alojamiento gratuito puede tardar en arrancar después de estar inactivo.
+El uso de Gemini conserva los límites y condiciones de tu proyecto de Google.
+
+Se conservan el servidor, la página, las fotos y el diseño de tu versión actual.
+Esta carpeta no contiene claves. Conserva tus archivos privados solo en tu PC.
